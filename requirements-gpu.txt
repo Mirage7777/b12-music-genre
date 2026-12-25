@@ -1,0 +1,9 @@
+# CPython 3.12.16. First install the PyTorch CUDA 12.8 wheel named in README.md.
+torch==2.11.0
+numpy==2.4.6
+scipy==1.18.0
+soundfile==0.14.0
+safetensors==0.8.0
+transformers==4.48.3
+tokenizers==0.21.4
+huggingface-hub==0.36.2

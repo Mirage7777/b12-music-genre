@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv*/
+models/
+features/
+refitted/
+arc_run/
+arc.parquet
+questions.json
+replayed*.csv
+fma_small/
+*.mp3
+*.wav
+.env

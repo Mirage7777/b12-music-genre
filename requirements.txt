@@ -1,0 +1,5 @@
+# Statistical rerun and figures. Tested on CPython 3.13.5, Windows.
+numpy==2.1.3
+threadpoolctl==3.5.0
+matplotlib==3.10.0
+pyarrow==19.0.0

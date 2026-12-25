@@ -1,0 +1,4 @@
+# Keep the original bytes for SHA256SUMS on Windows, macOS and Linux.
+* -text
+*.pt binary
+*.npz binary
